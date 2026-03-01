@@ -1,0 +1,15 @@
+server:
+  port: 8002
+
+ml-model:
+  url: ${ML_MODEL_URL:http://localhost:8000}
+
+allowed:
+  origins: ${ALLOWED_ORIGINS:http://localhost:3000}
+
+spring:
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:local}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
